@@ -61,7 +61,9 @@ public class Levels implements ChangeListener {
 
         if (hasWon && isRunning) {
             // JOptionPane.showMessageDialog(this, "Level" + currentLevel + "is completed", "You won!", JOptionPane.INFORMATION_MESSAGE);
-            updateLevelData(currentLevel + 1);
+            // After the last level, start again from level 1
+            int nextLevel = currentLevel < gameLevels.length ? currentLevel + 1 : 1;
+            updateLevelData(nextLevel);
             model.reset();
         } else if (hasLost) {
             // JOptionPane.showMessageDialog(this, "Level" + currentLevel + "is not completed", "You lost!", JOptionPane.INFORMATION_MESSAGE);
