@@ -3,11 +3,13 @@
 A Sokoban puzzle game with a graphical window and a text view.
 Built in a group of three in the course *Advanced Object-Oriented Programming* at Halmstad University.
 
-![Level 1](Screenshots/level_1.png)
+![The first level of the game](Screenshots/game.png)
 
 ## How to play
 
 Use the arrow keys to push every box onto a goal. You can push one box at a time. There are three levels. If no box can be moved any more, the level starts again.
+
+The levels are based on existing Sokoban puzzles. The sources are listed in the project report.
 
 ## Design
 
